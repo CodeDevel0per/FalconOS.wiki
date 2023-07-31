@@ -1,5 +1,7 @@
-# Fash (Shell)
+## Information
 The shell itself is called fash. It's a bash "clone" that has almost the best effort at copying everything that bash provides including a semi-auto tab completion for very specific and known keywords, although the shell file itself doesn't have it, the primary way that shell is used does, the shell file is more of like a command handler!, it features a lot of commands.
+
+## Commands
 This boring wiki will go through each one of them:
 - starty - a testing GUI thing not yet properly implemented
 - sysctl - consisting of a lot of sub commands, it refers to system control or sysctl, here are the sub commands:

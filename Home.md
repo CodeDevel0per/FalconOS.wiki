@@ -23,3 +23,6 @@ System:
 - **processMgr.cs** (process manager, as simple as that) contains all process names, a way to add and remove em' easier to manager stuff
 - **sudo.cs** (contains sudo, with all root stuff) runs as root (seriously, you need explanation for this)
 - **sysmgr.cs** (has the login function) to login to another user.
+
+## Why did I make this?
+Hmm.. so after my last heck of a disaster (Zypherix OS), I wanted to make a full on easy to use, linux-friendly, bash-like interface because the code I made previously was too cluttered so I made another one planning to make a lot of stuff almost no typical cosmos based OS make! So I went ahead and made this, using a lot of courage, I made my own executable format, a text editor (almost cloned), an init system, a full bash-like shell featuring the && thing and a process manager, followed by an assembly sorta compiler. Very not proud of myself. 👏🏻 

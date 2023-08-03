@@ -3,7 +3,7 @@ The shell itself is called fash. It's a bash "clone" that has almost the best ef
 
 ## Commands
 This boring wiki will go through each one of them:
-- starty - a testing GUI thing not yet properly implemented
+- starty - almost added GUI, has window manager and basic stuff
 - sysctl - consisting of a lot of sub commands, it refers to system control or sysctl, here are the sub commands:
    - gui=true - to change GUI variable mostly for debug purpose
    - gui=false - same as gui=true
